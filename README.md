@@ -1,2 +1,2 @@
-# first-repo
-Generative ai training
+# OUK Generative AI Training
+
